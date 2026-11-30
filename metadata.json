@@ -1,0 +1,6 @@
+{
+  "name": "Kōwhai Ako — Aotearoa NZ Homeschool",
+  "description": "Te Mātaiaho and NCEA home education companion for Aotearoa New Zealand teens (ages 13+) and whānau, featuring live study tracking, Socratic AI mentoring, and MoE regularity reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
